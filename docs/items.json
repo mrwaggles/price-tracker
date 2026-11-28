@@ -376,10 +376,15 @@
           "date": "2026-11-27",
           "price": 33.96,
           "status": "in stock"
+        },
+        {
+          "date": "2026-11-28",
+          "price": 33.96,
+          "status": "in stock"
         }
       ],
       "remove_url": "https://wa.me/16508702892?text=Remove+280-Thread-Count+Pima+Cotton+Percale+Pillowcases+-+White+from+the+price+tracker",
-      "updated_at": "2026-11-27",
+      "updated_at": "2026-11-28",
       "notes": "curl route hit L.L.Bean WAF denial 2026-11-09; read via cloud browser PDP color options (per-color prices confirmed).; alert sent 2026-11-27 for $33.96 (list $39.95, 15% code GIFT15 on PDP through 12/1; submission 47a3b08ebb4bc98da305e2d904bd57f07954bdcc99a599f93090efcfd304c1dc)"
     },
     {
@@ -748,9 +753,14 @@
           "date": "2026-11-27",
           "price": 33.96,
           "status": "in stock"
+        },
+        {
+          "date": "2026-11-28",
+          "price": 33.96,
+          "status": "in stock"
         }
       ],
-      "updated_at": "2026-11-27",
+      "updated_at": "2026-11-28",
       "notes": "curl route hit L.L.Bean WAF denial 2026-11-09; read via cloud browser PDP color options (per-color prices confirmed).; alert sent 2026-11-27 for $33.96 (list $39.95, 15% code GIFT15 on PDP through 12/1; submission 0af7b86c6a6c0dc2142e65695ccdf99b8d0fd4a139373bb57a2513045050552d)"
     },
     {
@@ -764,7 +774,7 @@
       "baseline_date": "2026-09-20",
       "baseline_note": "Sephora also $39.00 ($37.05 on auto-replenish)",
       "current": 39.0,
-      "current_status": "in stock",
+      "current_status": "out of stock",
       "remove_url": "https://wa.me/16508702892?text=Remove+Superfood+%2B+Niacinamide+Body+Cleanser+-+Elevated+Self+from+the+price+tracker",
       "history": [
         {
@@ -1119,9 +1129,15 @@
           "date": "2026-11-27",
           "price": 39.0,
           "status": "in stock"
+        },
+        {
+          "date": "2026-11-28",
+          "price": 39.0,
+          "status": "out of stock"
         }
       ],
-      "updated_at": "2026-11-27"
+      "updated_at": "2026-11-28",
+      "notes": "2026-11-28: 16.4oz full size now out of stock (sitewide up-to-50%-off promo runs in cart, but item not purchasable); 2.5oz $15 also OOS."
     },
     {
       "id": "mielle-rosemary-mint-shampoo-12oz",
@@ -1447,9 +1463,14 @@
           "date": "2026-11-27",
           "price": 6.99,
           "status": "in stock"
+        },
+        {
+          "date": "2026-11-28",
+          "price": 6.99,
+          "status": "in stock"
         }
       ],
-      "updated_at": "2026-11-27",
+      "updated_at": "2026-11-28",
       "notes": "alert sent 2026-10-21 for $9.31 (submission 278f8bba37f0b24b7c72f256f09bfb0dccfff600921f43617267dcbd0db01a53); alert sent 2026-10-25 for $9.93 (submission 2b235c32b8a9d21f98740c113b7774279e181b50d8e0b5dd0dc6bbaab0c4a0ac); alert sent 2026-11-19 for $6.99 (submission f84b96fd6bdb24b8c41216cf0d8659dee36c0402fd16cf0ae86bdbfe8c5dca44)"
     },
     {
@@ -1818,9 +1839,14 @@
           "date": "2026-11-27",
           "price": 12.6,
           "status": "in stock"
+        },
+        {
+          "date": "2026-11-28",
+          "price": 12.6,
+          "status": "in stock"
         }
       ],
-      "updated_at": "2026-11-27",
+      "updated_at": "2026-11-28",
       "notes": "alert sent 2026-11-27 for $12.60 (list $18.00, 30% code ENJOY30 on PDP; submission 0ee10370d05dc255787807ec4701d9f46761f423ce4b1814bb01827c45bb06e0)"
     },
     {
@@ -2189,9 +2215,14 @@
           "date": "2026-11-27",
           "price": 39.0,
           "status": "in stock"
+        },
+        {
+          "date": "2026-11-28",
+          "price": 39.0,
+          "status": "in stock"
         }
       ],
-      "updated_at": "2026-11-27"
+      "updated_at": "2026-11-28"
     },
     {
       "id": "wiz-full-color-a19-bulb-3pack",
@@ -2204,7 +2235,7 @@
       "baseline_date": "2026-09-21",
       "baseline_note": "Retailer changed 2026-10-24: Amazon page bot-walled, now tracking the exact same 3-pack at Home Depot (verified same product, manufacturer model 605634). $24.99 is the item price, not delivered - shipping unverified; free store pickup may be cheaper than delivery.",
       "current": 24.99,
-      "current_status": "in stock",
+      "current_status": "out of stock",
       "remove_url": "https://wa.me/16508702892?text=Remove+WiZ+Full+Color+A19+Smart+Bulb+%283-Pack%29+from+the+price+tracker",
       "history": [
         {
@@ -2495,9 +2526,15 @@
           "date": "2026-11-27",
           "price": 24.99,
           "status": "in stock"
+        },
+        {
+          "date": "2026-11-28",
+          "price": 24.99,
+          "status": "out of stock"
         }
       ],
-      "updated_at": "2026-11-27"
+      "updated_at": "2026-11-28",
+      "notes": "2026-11-28: still listed at $24.99 (search page) but pickup and delivery both unavailable - treated as out of stock; PDP buy box no longer renders."
     },
     {
       "id": "atlantic-print-digital-subscription",
@@ -2786,9 +2823,14 @@
           "date": "2026-11-27",
           "price": 99.99,
           "status": "in stock"
+        },
+        {
+          "date": "2026-11-28",
+          "price": 99.99,
+          "status": "in stock"
         }
       ],
-      "updated_at": "2026-11-27",
+      "updated_at": "2026-11-28",
       "notes": "web_fetch route broke 2026-11-07 (page returned empty shell two days running); read via cloud browser from 2026-11-08. Last web_fetch read 2026-11-06 at $99.99."
     },
     {
@@ -3142,9 +3184,14 @@
           "date": "2026-11-27",
           "price": 55.2,
           "status": "in stock"
+        },
+        {
+          "date": "2026-11-28",
+          "price": 55.2,
+          "status": "in stock"
         }
       ],
-      "updated_at": "2026-11-27",
+      "updated_at": "2026-11-28",
       "notes": "alert sent 2026-11-19 for $55.20 (submission fe0d3a48ff1c7b4135ef55ca3a30aa32e3204806d514e06108a62e8dc4484e99)"
     },
     {
@@ -3157,10 +3204,10 @@
       "baseline": 479.0,
       "baseline_date": "2026-11-07",
       "baseline_note": "Greek retail listing price via Skroutz on 2026-11-07: Black, Desert Taupe and Indigo Blue colorways each listed from EUR 479.00; this card tracks the cheapest of those three. EU Butterfly 2 has the lay-flat seat; US Butterfly 2 Plus adds a built-in newborn foot cover. Listing price only - delivery cost unknown without a Greek destination. Daily check reads the Skroutz search listings for all three colorways and records the lowest.",
-      "current": 430.0,
+      "current": 413.09,
       "current_status": "in stock",
       "remove_url": "https://wa.me/16508702892?text=Remove+Bugaboo+Butterfly+2+stroller+%28Greece%2C+cheapest+color%29+from+the+price+tracker",
-      "updated_at": "2026-11-27",
+      "updated_at": "2026-11-28",
       "history": [
         {
           "date": "2026-11-07",
@@ -3276,9 +3323,14 @@
           "date": "2026-11-27",
           "price": 430.0,
           "status": "in stock"
+        },
+        {
+          "date": "2026-11-28",
+          "price": 413.09,
+          "status": "in stock"
         }
       ],
-      "notes": "alert sent 2026-11-11 for EUR 445.45 (submission 785de102a73ec30e5d142a307599ea1f1eaaa97cbe80000c85ceff1df50c9b77); alert sent 2026-11-18 for EUR 430.00 (submission 1e6bd1f6a3b668f97f6604874938618d3d5b48a3dd51b77dbb2d942590b07791)"
+      "notes": "alert sent 2026-11-11 for EUR 445.45 (submission 785de102a73ec30e5d142a307599ea1f1eaaa97cbe80000c85ceff1df50c9b77); alert sent 2026-11-18 for EUR 430.00 (submission 1e6bd1f6a3b668f97f6604874938618d3d5b48a3dd51b77dbb2d942590b07791) 2026-11-28: Skroutz Desert Taupe from-price dropped to EUR 413.09 (Babydream, free shipping, delivery by Dec 2; 5 shops listed). Alert sent 2026-11-28 for EUR 413.09 (submission b0715e3bbd9da2fd414b0d16a0fbafe6a1aeb0fc10e1cc86a26a50a1b699f27a)."
     },
     {
       "id": "bugaboo-butterfly-2-stroller-greece-forest-green",
@@ -3293,7 +3345,7 @@
       "current": 430.0,
       "current_status": "in stock",
       "remove_url": "https://wa.me/16508702892?text=Remove+Bugaboo+Butterfly+2+stroller+%28Greece%2C+Forest+Green%29+from+the+price+tracker",
-      "updated_at": "2026-11-27",
+      "updated_at": "2026-11-28",
       "history": [
         {
           "date": "2026-11-07",
@@ -3407,6 +3459,11 @@
         },
         {
           "date": "2026-11-27",
+          "price": 430.0,
+          "status": "in stock"
+        },
+        {
+          "date": "2026-11-28",
           "price": 430.0,
           "status": "in stock"
         }
@@ -3539,7 +3596,7 @@
           "status": "in stock"
         }
       ],
-      "notes": "2026-11-27: Smallable PDP returning server error page all day (web_fetch stub + browser error, both configs); no history entry. Reported to parent via sweep watch rules."
+      "notes": "2026-11-27: Smallable PDP returning server error page all day (web_fetch stub + browser error, both configs); no history entry. Reported to parent via sweep watch rules. 2026-11-28: Smallable PDP still server-error all day (web_fetch + browser); no history entry. Outage already reported to parent 2026-11-27."
     },
     {
       "id": "bugaboo-butterfly-2-stroller-babycare-black",
@@ -3554,7 +3611,7 @@
       "current": 389.0,
       "current_status": "out of stock",
       "remove_url": "https://wa.me/16508702892?text=Remove+Bugaboo+Butterfly+2+%28Babycare.nl%2C+ships+to+Greece%29+from+the+price+tracker",
-      "updated_at": "2026-11-27",
+      "updated_at": "2026-11-28",
       "history": [
         {
           "date": "2026-11-07",
@@ -3671,6 +3728,11 @@
           "date": "2026-11-27",
           "price": 389.0,
           "status": "out of stock"
+        },
+        {
+          "date": "2026-11-28",
+          "price": 389.0,
+          "status": "out of stock"
         }
       ],
       "notes": "alerts sent: 2026-11-08 EUR 449.00 (submission d97a6c847233dc0bf5c671fdd4d343fa24eff65acd143c3b0f7fb535821487c9); 2026-11-14 EUR 389.00 (submission 153a568483e38a22b628ac7982a7068ebe97e5d44f18ab1423a56e80401ee049) 2026-11-18 evening: Special Price EUR 389 ended; live price EUR 499.00 confirmed via fresh fetch + browser. Morning's EUR 389 reading came from a cached page; EUR 389 readings 2026-11-15..17 may also have been cache-affected (alert of 2026-11-14 was sent on the evidence then available).; 2026-11-20 EUR 349.30, out of stock at this price, expected shipping Nov 29 (submission 8dd578d6a7acc4a0767f85e670ed9974c759fe24e50a88c3a9b2a98215c76eb3)"
@@ -3688,7 +3750,7 @@
       "current": 399.0,
       "current_status": "in stock",
       "remove_url": "https://wa.me/16508702892?text=Remove+Bugaboo+Butterfly+2+%28Babymax.nl%2C+ships+to+Greece%29+from+the+price+tracker",
-      "updated_at": "2026-11-21",
+      "updated_at": "2026-11-28",
       "history": [
         {
           "date": "2026-11-18",
@@ -3735,9 +3797,14 @@
           "date": "2026-11-26",
           "price": 399.0,
           "status": "in stock"
+        },
+        {
+          "date": "2026-11-28",
+          "price": 399.0,
+          "status": "in stock"
         }
       ],
-      "notes": "2026-11-27: Babymax delisted this standalone Heritage Black listing (page now 404, Black Friday sellout). Kept as a return watch per parent instruction; check daily for the listing coming back, treat a return as a restock (report to parent, no email). No history entries while 404."
+      "notes": "2026-11-27: Babymax delisted this standalone Heritage Black listing (page now 404, Black Friday sellout). Kept as a return watch per parent instruction; check daily for the listing coming back, treat a return as a restock (report to parent, no email). No history entries while 404. 2026-11-28: standalone Heritage Black listing returned 2026-11-27 ~6:44pm PST at EUR 399 in stock; restock reported to parent same evening; recording resumed."
     },
     {
       "id": "bugaboo-butterfly-2-stroller-babymax-deep-indigo",
@@ -3757,9 +3824,15 @@
           "date": "2026-11-27",
           "price": 399.0,
           "status": "in stock"
+        },
+        {
+          "date": "2026-11-28",
+          "price": 399.0,
+          "status": "in stock"
         }
       ],
-      "notes": "Added 2026-11-27 per user instruction (via parent): track Deep Indigo after the Heritage Black standalone was delisted."
+      "notes": "Added 2026-11-27 per user instruction (via parent): track Deep Indigo after the Heritage Black standalone was delisted.",
+      "updated_at": "2026-11-28"
     }
   ]
 }
