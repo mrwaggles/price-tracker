@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02",
+  "updated_at": "2026-12-03",
   "items": [
     {
       "id": "llbean-pima-percale-pillowcases-white",
@@ -401,6 +401,11 @@
           "date": "2026-12-02",
           "price": 39.95,
           "status": "in stock"
+        },
+        {
+          "date": "2026-12-03",
+          "price": 39.95,
+          "status": "in stock"
         }
       ],
       "remove_url": "https://wa.me/16508702892?text=Remove+280-Thread-Count+Pima+Cotton+Percale+Pillowcases+-+White+from+the+price+tracker",
@@ -796,6 +801,11 @@
         },
         {
           "date": "2026-12-02",
+          "price": 39.95,
+          "status": "in stock"
+        },
+        {
+          "date": "2026-12-03",
           "price": 39.95,
           "status": "in stock"
         }
@@ -1194,6 +1204,11 @@
           "date": "2026-12-02",
           "price": 39.0,
           "status": "out of stock"
+        },
+        {
+          "date": "2026-12-03",
+          "price": 39.0,
+          "status": "out of stock"
         }
       ],
       "updated_at": "2026-12-01",
@@ -1548,6 +1563,11 @@
           "date": "2026-12-02",
           "price": 9.99,
           "status": "in stock"
+        },
+        {
+          "date": "2026-12-03",
+          "price": 9.99,
+          "status": "in stock"
         }
       ],
       "updated_at": "2026-12-01",
@@ -1563,7 +1583,7 @@
       "baseline": 18.0,
       "baseline_date": "2026-09-20",
       "baseline_note": "Amazon carries base33 (asin B0BKQSXB14), price unconfirmed",
-      "current": 12.6,
+      "current": 18.0,
       "current_status": "in stock",
       "remove_url": "https://wa.me/16508702892?text=Remove+Base33+Crew+Grip+Socks+-+Olive+M+from+the+price+tracker",
       "history": [
@@ -1944,10 +1964,15 @@
           "date": "2026-12-02",
           "price": 12.6,
           "status": "in stock"
+        },
+        {
+          "date": "2026-12-03",
+          "price": 18.0,
+          "status": "in stock"
         }
       ],
       "updated_at": "2026-12-01",
-      "notes": "alert sent 2026-11-27 for $12.60 (list $18.00, 30% code ENJOY30 on PDP; submission 0ee10370d05dc255787807ec4701d9f46761f423ce4b1814bb01827c45bb06e0)"
+      "notes": "alert sent 2026-11-27 for $12.60 (list $18.00, 30% code ENJOY30 on PDP; submission 0ee10370d05dc255787807ec4701d9f46761f423ce4b1814bb01827c45bb06e0) 2026-12-03: ENJOY30 30% promo no longer shown on PDP; effective price reverted 12.60 -> 18.00 list. No alert (rise)."
     },
     {
       "id": "magiclinen-natural-linen-pillowcase-queen",
@@ -2340,6 +2365,11 @@
           "date": "2026-12-02",
           "price": 39.0,
           "status": "in stock"
+        },
+        {
+          "date": "2026-12-03",
+          "price": 39.0,
+          "status": "in stock"
         }
       ],
       "updated_at": "2026-12-01"
@@ -2671,6 +2701,11 @@
           "date": "2026-12-02",
           "price": 24.99,
           "status": "out of stock"
+        },
+        {
+          "date": "2026-12-03",
+          "price": 24.99,
+          "status": "out of stock"
         }
       ],
       "updated_at": "2026-12-01",
@@ -2986,6 +3021,11 @@
         },
         {
           "date": "2026-12-02",
+          "price": 99.99,
+          "status": "in stock"
+        },
+        {
+          "date": "2026-12-03",
           "price": 99.99,
           "status": "in stock"
         }
@@ -3369,6 +3409,11 @@
           "date": "2026-12-02",
           "price": 55.2,
           "status": "in stock"
+        },
+        {
+          "date": "2026-12-03",
+          "price": 55.2,
+          "status": "in stock"
         }
       ],
       "updated_at": "2026-12-01",
@@ -3526,6 +3571,11 @@
         },
         {
           "date": "2026-12-02",
+          "price": 430.0,
+          "status": "in stock"
+        },
+        {
+          "date": "2026-12-03",
           "price": 430.0,
           "status": "in stock"
         }
@@ -3686,6 +3736,11 @@
           "date": "2026-12-02",
           "price": 430.0,
           "status": "in stock"
+        },
+        {
+          "date": "2026-12-03",
+          "price": 430.0,
+          "status": "in stock"
         }
       ],
       "notes": "alert sent 2026-11-12 for EUR 479.00 (submission 9fa247b05c9dfa2935ea3188a5516dea236c3ef41eb5e8b47e74e82da7e5fb6e); alert sent 2026-11-18 for EUR 430.00 (submission 29b89168e7689e0e6ef3ab6a07a37338c52afb20a97c531ebb2305be4da1922d)"
@@ -3827,6 +3882,11 @@
         },
         {
           "date": "2026-12-02",
+          "price": 479.0,
+          "status": "in stock"
+        },
+        {
+          "date": "2026-12-03",
           "price": 479.0,
           "status": "in stock"
         }
@@ -3988,6 +4048,11 @@
           "date": "2026-12-02",
           "price": 389.0,
           "status": "out of stock"
+        },
+        {
+          "date": "2026-12-03",
+          "price": 389.0,
+          "status": "out of stock"
         }
       ],
       "notes": "alerts sent: 2026-11-08 EUR 449.00 (submission d97a6c847233dc0bf5c671fdd4d343fa24eff65acd143c3b0f7fb535821487c9); 2026-11-14 EUR 389.00 (submission 153a568483e38a22b628ac7982a7068ebe97e5d44f18ab1423a56e80401ee049) 2026-11-18 evening: Special Price EUR 389 ended; live price EUR 499.00 confirmed via fresh fetch + browser. Morning's EUR 389 reading came from a cached page; EUR 389 readings 2026-11-15..17 may also have been cache-affected (alert of 2026-11-14 was sent on the evidence then available).; 2026-11-20 EUR 349.30, out of stock at this price, expected shipping Nov 29 (submission 8dd578d6a7acc4a0767f85e670ed9974c759fe24e50a88c3a9b2a98215c76eb3)"
@@ -4077,6 +4142,11 @@
           "date": "2026-12-02",
           "price": 399.0,
           "status": "in stock"
+        },
+        {
+          "date": "2026-12-03",
+          "price": 399.0,
+          "status": "in stock"
         }
       ],
       "notes": "2026-11-27: Babymax delisted this standalone Heritage Black listing (page now 404, Black Friday sellout). Kept as a return watch per parent instruction; check daily for the listing coming back, treat a return as a restock (report to parent, no email). No history entries while 404. 2026-11-28: standalone Heritage Black listing returned 2026-11-27 ~6:44pm PST at EUR 399 in stock; restock reported to parent same evening; recording resumed."
@@ -4122,6 +4192,11 @@
         },
         {
           "date": "2026-12-02",
+          "price": 399.0,
+          "status": "in stock"
+        },
+        {
+          "date": "2026-12-03",
           "price": 399.0,
           "status": "in stock"
         }
